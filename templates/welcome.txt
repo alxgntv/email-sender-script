@@ -1,0 +1,11 @@
+Hi {{name}},
+
+Welcome aboard! Your account ({{email}}) is now active.
+
+Company: {{company}}
+Details: {{details}}
+
+If you have any questions, just reply to this email.
+
+Best regards,
+The Team
